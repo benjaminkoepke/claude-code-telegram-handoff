@@ -1,0 +1,22 @@
+{
+  "name": "telegram-handoff",
+  "version": "0.1.0",
+  "description": "Redelivers your mid-turn Telegram messages as your own words once Claude is idle",
+  "author": { "name": "claude-code-telegram-handoff" },
+  "license": "Apache-2.0",
+  "keywords": ["telegram", "channel", "mod"],
+  "userConfig": {
+    "user_ids": {
+      "type": "string",
+      "title": "Who speaks for you",
+      "description": "Numeric Telegram user IDs, separated by commas. Usually just your own. Everyone listed can instruct and approve as you. * means everyone your Telegram plugin lets through.",
+      "required": true
+    },
+    "include_groups": {
+      "type": "boolean",
+      "title": "Include group chats",
+      "description": "Also redeliver messages these people write in group chats, not only in direct messages to the bot.",
+      "default": false
+    }
+  }
+}

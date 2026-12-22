@@ -1,0 +1,12 @@
+{
+  "name": "claude-code-telegram-handoff",
+  "description": "Redelivers your mid-turn Telegram messages as your own words once Claude is idle",
+  "owner": { "name": "claude-code-telegram-handoff" },
+  "plugins": [
+    {
+      "name": "telegram-handoff",
+      "source": "./telegram-handoff",
+      "description": "Redelivers your mid-turn Telegram messages as your own words once Claude is idle"
+    }
+  ]
+}

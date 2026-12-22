@@ -1,0 +1,4 @@
+{
+  "description": "Redelivers mid-turn Telegram messages once Claude is idle",
+  "modules": ["./register.js"]
+}
